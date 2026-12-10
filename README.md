@@ -1,5 +1,11 @@
 # React + TypeScript + Vite
 
+## Review the project
+
+**Open the local Vite starter.** Run `npm install` and `npm run dev`, then open the URL printed by Vite. The starter page checks that the React and TypeScript template runs. Use `npm run build` to verify the production bundle.
+
+[React entry point](src/App.tsx) · [Build scripts](package.json)
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 While this project uses React, Vite supports many popular JS frameworks. [See all the supported frameworks](https://vitejs.dev/guide/#scaffolding-your-first-vite-project).
